@@ -1,0 +1,7 @@
+Shipment ID,Destination,Quantity,Status
+S004,Mumbai,300,Delivered
+S002,Singapore,250,Pending
+S005,Bengaluru,200,Pending
+S003,Chennai,150,Delayed
+S006,Dubai,120,Delivered
+S001,Dubai,100,Delivered
